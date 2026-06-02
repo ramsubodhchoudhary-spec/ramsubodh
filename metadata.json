@@ -1,0 +1,6 @@
+{
+  "name": "Production Report Assistant",
+  "description": "An expert steel plant production reporter. Extract data from registers and heat cards automatically, calculate sums with 100% mathematical accuracy, and generate standard production reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
